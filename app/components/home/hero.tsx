@@ -12,11 +12,11 @@ const Hero = () => {
             </h1>
 
             <h2 className='text-4xl sm:text-6xl tracking-tighter sm:tracking-tight font-extrabold text-slate-500 mb-8 sm:mb-6'>
-                Frontend Developer
+                Software Engineer
             </h2>
 
             <p className='text-lg pb-3 max-w-xl mx-auto mb-8 sm:mb-12'>
-                I specialise in building user interfaces for web applications. Currently working at <a href='https://www.ir35shield.co.uk/' className='text-primary-500 hover:underline whitespace-nowrap'>IR35 Shield</a>.
+                I build web applications, specialising in the frontend.<br />Currently working at <a href='https://www.ir35shield.co.uk/' className='text-primary-500 hover:underline whitespace-nowrap'>IR35 Shield</a>.
             </p>
 
             <div>

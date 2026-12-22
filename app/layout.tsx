@@ -6,9 +6,9 @@ import './globals.css';
 const inter = Inter({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
-    title: 'Max Mallett | Frontend Developer',
+    title: 'Max Mallett | Software Engineer',
     description:
-        'I specialise in building user interfaces for web applications.',
+        'I build web applications, specialising in the frontend.',
     applicationName: 'Max Mallett Portfolio',
     authors: { name: 'Max Mallett' },
     generator: 'Next.js',
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
     openGraph: {
         type: 'website',
         url: 'https://maxmallett.co.uk',
-        title: 'Max Mallett | Frontend Developer',
+        title: 'Max Mallett | Software Engineer',
         description:
-            'I specialise in building user interfaces for web applications.',
+            'I build web applications, specialising in the frontend.',
         siteName: 'Max Mallett Portfolio',
         images: [
             {
