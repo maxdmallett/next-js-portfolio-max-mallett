@@ -38,7 +38,7 @@ export const projects: Project[] = [
         websiteUrl: 'https://www.ir35shield.co.uk/Articles/',
         featured: true,
     },
-    {
+    /* {
         slug: 'maxmallett-portfolio-website',
         title: 'maxmallett.co.uk',
         shortDescription: 'My portfolio website, created to showcase some of the professional and personal projects I have completed. Built using NextJS, Typescript, Tailwind, and deployed on Vercel.',
@@ -46,7 +46,7 @@ export const projects: Project[] = [
         skills: ['NextJS', 'Typescript', 'Tailwind', 'Figma', 'Vercel'],
         articleContent: PortfolioArticle,
         featured: true,
-    },
+    }, */
     {
         slug: 'pubg-stats',
         title: 'PUBG Stats Tracker',

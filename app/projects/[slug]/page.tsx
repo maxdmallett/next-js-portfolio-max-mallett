@@ -1,4 +1,14 @@
-'use client';
+import { notFound } from 'next/navigation';
+
+/*
+    Project pages are currently disabled.
+    Next.js requires a default export here, so this stub returns a 404.
+*/
+const ProjectPage = () => notFound();
+
+export default ProjectPage;
+
+/* 'use client';
 
 import React from 'react';
 import Hero from '../../components/projects/hero';
@@ -14,10 +24,10 @@ const ProjectPage = (props: any) => {
 
     return (
         <>
-            {/*
-                Empty div required to fix NextJS bug where the page does not scroll to top when navigated to on mobile
-                This seems to be caused when the 'fixed' class is active on the navbar
-            */}
+            {
+                // Empty div required to fix NextJS bug where the page does not scroll to top when navigated to on mobile
+                // This seems to be caused when the 'fixed' class is active on the navbar
+            }
             <div></div>
             <Navbar />
 
@@ -35,4 +45,4 @@ const ProjectPage = (props: any) => {
     );
 };
 
-export default ProjectPage;
+export default ProjectPage; */

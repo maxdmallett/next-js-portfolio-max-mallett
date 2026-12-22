@@ -1,7 +1,5 @@
 ## Max Mallett Portfolio Website
 
-Welcome to my portfolio website repository.
-
 Visit the [live site](http://www.maxmallett.co.uk).
 
 ## Running Locally
