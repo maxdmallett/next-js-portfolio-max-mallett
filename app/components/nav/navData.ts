@@ -20,9 +20,10 @@ export const navItems: NavItem[] = [
         href: '/#projects',
         sectionId: 'projects',
     },
-    {
-        label: 'Contact',
-        href: '/#contact',
-        sectionId: 'contact',
-    }
 ];
+
+export const contactNavItem: NavItem = {
+    label: 'CONTACT',
+    href: '/#contact',
+    sectionId: 'contact',
+};

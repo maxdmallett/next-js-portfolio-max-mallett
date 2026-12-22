@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import MobileNavMenu from './mobileNavMenu';
-import { navItems } from './navData';
+import { contactNavItem, navItems } from './navData';
 import { handleRouteLinkClick } from '../../helpers/handleRouteLinkClick';
 
 interface NavbarProps {
@@ -67,11 +67,12 @@ const Navbar = (props: NavbarProps) => {
 
             <div className="hidden mr-3 space-x-4 lg:flex">
                 <Link
-                    href="/docs/Max_Mallett_Frontend_Developer_CV.pdf"
-                    target="_blank"
+                    href={contactNavItem.href}
+                    data-sectionid={contactNavItem.sectionId}
+                    onClick={handleRouteLinkClick}
                     className="px-6 py-1.5 text-primary-500 bg-transparent border border-primary-500 rounded-md md:ml-5 hover:bg-primary-700 hover:border-transparent hover:text-white transition duration-200 ease-in-out"
                 >
-                    CV
+                    {contactNavItem.label}
                 </Link>
             </div>
 

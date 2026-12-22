@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { navItems } from './navData';
+import { contactNavItem, navItems } from './navData';
 import { handleRouteLinkClick } from '../../helpers/handleRouteLinkClick';
 import MobileMenuIconLink from '../mobileMenuIconLink';
 import {
@@ -69,11 +69,12 @@ const MobileNavMenu = (props: MobileNavMenuProps) => {
                 ))}
                 <li>
                     <Link
-                        href="/docs/Max_Mallett_Frontend_Developer_CV.pdf"
-                        target="_blank"
+                        href={contactNavItem.href}
+                        data-sectionid={contactNavItem.sectionId}
+                        onClick={handleLinkClick}
                         className="block px-4 py-2 mb-3 text-lg font-normal text-primary-300 uppercase"
                     >
-                        CV
+                        {contactNavItem.label}
                     </Link>
                 </li>
             </ul>
